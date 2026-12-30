@@ -1,30 +1,62 @@
-### Hi there 👋, my name is Armando
-#### and I'm an aspiring Front-End Developer!
-![banner](/readme_banner.png)
+<div align="center">
 
-I'm an aspiring front-end developer with a background in IT help desk support. 
-I've already studied HTML, CSS, and JavaScript, and I'm currently taking a course to strengthen my skills and learn modern tools like React.
+# Armando
 
-I'm passionate about technology and always looking to improve my skills and grow as a developer. Right now, I'm focused on mastering the basics and building small projects to reinforce what I learn.
+**Independent Android Developer · Offline-First Systems · Native UI Craft**
 
-Skills: HTML, CSS, JavaScript
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a></p>
+Building calm, native Android software where users own their data.
+
+<br />
+
+<a href="https://x.com/TUO_HANDLE">
+  <img src="https://img.shields.io/badge/X-@TUO_HANDLE-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+<a href="mailto:tuo-indirizzo@esempio.com">
+  <img src="https://img.shields.io/badge/Email-Contact-2A262B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+</div>
+
+<br />
 
 ---
 
-### 🌱 Currently Learning
-- Deepening my understanding of JavaScript
-- How to build apps with React
-- Mastering version control with Git & GitHub
-- Improving responsive design techniques
+### Currently Building
 
-### 📫 How to reach me
-- [Email](mailto:armandosleimil@gmail.com)
+<table>
+  <tr>
+    <td width="100%">
+      <strong>Once</strong> <sub><code>Android · Closed Testing</code></sub><br /><br />
+      An independent, native Android journaling app built from the ground up with <strong>Kotlin</strong> and <strong>Jetpack Compose</strong>.<br />
+      Designed around calm writing, native motion, offline-first storage, and encrypted portable backups — with no accounts, no tracking, and no streaks.
+      <br /><br />
+      <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Room / SQLite FTS5</code> · <code>Media3</code> · <code>Encrypted Backups</code>
+    </td>
+  </tr>
+</table>
 
-### 🎯 Goals
-- Level up my skills by working on real-world projects
-- Contribute to open source
-- Build small projects to apply what I learn
-- Land my first front-end developer role
+<br />
+
+### Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,sqlite,gradle,git,github,html,css,js&theme=dark" alt="Tech Stack" />
+</div>
+
+<br />
+
+### Focus & Engineering
+
+| Area | What I care about |
+| :--- | :--- |
+| **Native Android** | Jetpack Compose, Material 3, smooth gestures, Predictive Back, responsive layouts |
+| **Data & Privacy** | Offline-first architecture, SQLite / Room, FTS5 search, crash-safe writes, encrypted backups |
+| **UI Craft** | Rapid HTML/CSS prototyping translated faithfully into native Compose animations & typography |
+
+<br />
+
+---
+
+<div align="center">
+  <sub>Focused on shipping thoughtful, resilient software.</sub>
+</div>
