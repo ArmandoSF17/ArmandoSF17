@@ -7,5 +7,5 @@
 <br>
 
 <sub>
-  <a href="mailto:armandosf.dev@gmail.com">armandosf.dev@gmail.com</a> · Once Journal name and logo © Armando. All rights reserved.
+  <a href="mailto:armandosf.dev@gmail.com">armandosf.dev@gmail.com</a>
 </sub>
